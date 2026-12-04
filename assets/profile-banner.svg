@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-labelledby="title desc">
+  <title id="title">Paisagismo e cibersegurança</title>
+  <desc id="desc">Banner abstrato em verde profundo e azul, com folhas, linhas topográficas e um escudo digital.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b211c"/>
+      <stop offset=".55" stop-color="#102d35"/>
+      <stop offset="1" stop-color="#101c32"/>
+    </linearGradient>
+    <linearGradient id="leaf" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#a7f3d0"/>
+      <stop offset="1" stop-color="#2dd4bf"/>
+    </linearGradient>
+    <linearGradient id="shield" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#67e8f9"/>
+      <stop offset="1" stop-color="#a5b4fc"/>
+    </linearGradient>
+    <pattern id="grid" width="42" height="42" patternUnits="userSpaceOnUse">
+      <path d="M42 0H0V42" fill="none" stroke="#d1fae5" stroke-opacity=".08" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="360" rx="24" fill="url(#bg)"/>
+  <rect width="1200" height="360" rx="24" fill="url(#grid)"/>
+  <g fill="none" stroke="#6ee7b7" stroke-opacity=".16" stroke-width="2">
+    <path d="M-40 260C110 150 190 340 350 220S610 110 760 210s270 120 500-30"/>
+    <path d="M-50 290C110 180 200 370 365 250S620 140 775 240s270 120 500-30"/>
+    <path d="M-50 320C110 210 200 400 380 280S630 170 790 270s270 120 500-30"/>
+  </g>
+  <g transform="translate(125 76)">
+    <path d="M72 176C-7 140-12 53 58 18c56 47 62 111 14 158Z" fill="url(#leaf)" opacity=".95"/>
+    <path d="M72 176C77 104 66 55 58 18" fill="none" stroke="#0b211c" stroke-width="4" stroke-linecap="round"/>
+    <path d="M72 176C142 147 172 78 127 24c-64 23-91 87-55 152Z" fill="#34d399" opacity=".82"/>
+    <path d="M72 176C94 111 113 64 127 24" fill="none" stroke="#0b211c" stroke-width="4" stroke-linecap="round"/>
+    <path d="M72 176V218" stroke="#a7f3d0" stroke-width="5" stroke-linecap="round"/>
+  </g>
+  <g transform="translate(885 64)">
+    <path d="M90 0 170 30v67c0 57-34 99-80 124C44 196 10 154 10 97V30Z" fill="#67e8f9" fill-opacity=".08" stroke="url(#shield)" stroke-width="5"/>
+    <path d="M90 42 132 58v39c0 31-16 55-42 72-26-17-42-41-42-72V58Z" fill="none" stroke="#a5f3fc" stroke-width="3" opacity=".85"/>
+    <path d="m68 99 15 15 31-34" fill="none" stroke="#a7f3d0" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="90" cy="20" r="5" fill="#a5f3fc"/>
+  </g>
+  <g fill="#e2e8f0" font-family="Arial, Helvetica, sans-serif">
+    <text x="320" y="148" font-size="20" letter-spacing="5" fill="#a7f3d0">PRÁTICA · ESTUDO · EVOLUÇÃO</text>
+    <text x="316" y="205" font-size="44" font-weight="700">Paisagismo &amp; Segurança Digital</text>
+    <text x="320" y="245" font-size="20" fill="#cbd5e1">Conhecimento aplicado, com responsabilidade e propósito.</text>
+  </g>
+</svg>
