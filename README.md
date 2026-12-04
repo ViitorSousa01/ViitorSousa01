@@ -65,19 +65,20 @@ Gosto de aprender fazendo, documentar processos e transformar conhecimento em pr
 
 ## Projetos em destaque
 
+### [Caderno de Campo — Paisagismo](https://github.com/ViitorSousa01/Paisagismo-caderno-de-campo)
+
+Repositório de estudos práticos sobre preparo do solo, plantio, espaçamento, irrigação, adubação e manejo de gramados. Inclui checklists de execução e exercícios de observação para transformar a rotina de campo em aprendizado documentado.
+
 ### [Aura Soluções](https://github.com/ViitorSousa01/aura-foundation)
 
 Projeto de plataforma web em evolução, com frontend em Next.js e backend em FastAPI. O repositório está sendo organizado com foco em qualidade, documentação e práticas básicas de segurança.
 
 > Projeto em desenvolvimento. Recursos que dependem de serviços externos, como autenticação completa e IA, permanecem desativados até serem implementados corretamente.
 
-## O que estou construindo por aqui
+## Próximos passos
 
-- **Caderno de Paisagismo:** registros de campo, checklists de implantação, manutenção de jardins e gramados.
-- **Laboratório de Cibersegurança:** anotações de estudo, pequenos exercícios e procedimentos defensivos em ambientes controlados.
+- **Laboratório de Cibersegurança:** repositório independente de fundamentos, anotações e exercícios defensivos em ambientes controlados. Será destacado aqui quando estiver criado e tiver seu conteúdo inicial.
 - **Projetos práticos:** ferramentas simples para organizar rotinas, documentar processos e resolver problemas reais.
-
-Essas frentes serão publicadas em repositórios próprios conforme cada projeto tiver conteúdo funcional e documentação suficiente.
 
 ## Princípios
 
