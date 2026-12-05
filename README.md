@@ -1,94 +1,105 @@
-<!--
-  Perfil pessoal de Vitor Sousa.
-  Foco: paisagismo/jardinagem técnica e cibersegurança em formação.
--->
+<!-- Perfil de Vitor Sousa | apresentação pessoal e projetos públicos -->
 
 <p align="center">
-  <img src="./assets/profile-banner.svg" alt="Paisagismo e cibersegurança — Vitor Sousa" width="100%" />
+  <img src="./assets/profile-banner.svg" alt="Paisagismo, tecnologia e segurança digital" width="100%" />
 </p>
 
 <h1 align="center">Vitor Sousa</h1>
 
 <p align="center">
-  <strong>Paisagismo e jardinagem técnica · Cibersegurança em formação</strong>
+  <strong>Paisagismo e jardinagem técnica · Tecnologia aplicada · Segurança digital em formação</strong>
 </p>
 
 <p align="center">
-  Construindo conhecimento na prática: cuidado com áreas verdes, organização de processos e estudo de tecnologia e segurança digital.
+  Aprendo na prática, documento o processo e desenvolvo ferramentas para resolver problemas reais.
 </p>
 
 <p align="center">
-  <a href="https://github.com/ViitorSousa01?tab=repositories">
-    <img src="https://img.shields.io/badge/Explorar-reposit%C3%B3rios-173f35?style=for-the-badge&logo=github&logoColor=white" alt="Explorar repositórios" />
+  <a href="https://github.com/ViitorSousa01/Paisagismo-caderno-de-campo">
+    <img src="https://img.shields.io/badge/PROJETO%20PRINCIPAL-VerdeOS-246b4a?style=for-the-badge&logo=leaflet&logoColor=white" alt="Projeto principal VerdeOS" />
   </a>
   <a href="https://github.com/ViitorSousa01/aura-foundation">
-    <img src="https://img.shields.io/badge/Projeto-Aura%20Solu%C3%A7%C3%B5es-123b52?style=for-the-badge&logo=github&logoColor=white" alt="Aura Soluções" />
+    <img src="https://img.shields.io/badge/PLATAFORMA-Aura%20Solu%C3%A7%C3%B5es-183b56?style=for-the-badge&logo=github&logoColor=white" alt="Aura Soluções" />
   </a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/ViitorSousa01?tab=repositories">Repositórios</a> ·
+  <a href="https://github.com/ViitorSousa01/Paisagismo-caderno-de-campo#-documentação">Documentação VerdeOS</a> ·
+  <a href="https://viitorsousa01.github.io/Paisagismo-caderno-de-campo/">Aplicação VerdeOS</a>
 </p>
 
 ---
 
-## Sobre mim
+## 👋 Apresentação
 
-Minha trajetória profissional está ligada à **jardinagem e à manutenção de áreas verdes**. Tenho interesse especial em evoluir no paisagismo, aprimorar técnicas de implantação e conservação e registrar aprendizados que possam ser aplicados no trabalho de campo.
+Minha experiência profissional está ligada à **jardinagem, implantação e manutenção de áreas verdes**. Tenho interesse em aprofundar meus conhecimentos de paisagismo, manejo, planejamento de serviços e organização de operações.
 
-Em paralelo, estou direcionando meus estudos para **cibersegurança**, começando pelos fundamentos e por práticas defensivas em ambientes próprios e autorizados.
+Também estudo desenvolvimento de software e segurança digital. Gosto de entender como as coisas funcionam, experimentar com responsabilidade e transformar necessidades concretas em ferramentas úteis.
 
-Gosto de aprender fazendo, documentar processos e transformar conhecimento em projetos úteis.
+Este perfil reúne projetos próprios, estudos e documentação. Procuro deixar claro o que está implementado, o que está em desenvolvimento e o que ainda é apenas planejamento.
 
-## Áreas de interesse
+## 🌿 Projeto em destaque — VerdeOS
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>🌱 Paisagismo e jardinagem</h3>
-      <ul>
-        <li>Implantação e manutenção de jardins</li>
-        <li>Preparo e manejo do solo</li>
-        <li>Plantio, espaçamento e acabamento</li>
-        <li>Irrigação, adubação e tratos culturais</li>
-        <li>Gramados e manutenção de áreas externas</li>
-      </ul>
-    </td>
-    <td width="50%" valign="top">
-      <h3>🛡️ Cibersegurança</h3>
-      <ul>
-        <li>Fundamentos de redes e Linux</li>
-        <li>Segurança de sistemas e aplicações web</li>
-        <li>Boas práticas de proteção e privacidade</li>
-        <li>OWASP e análise de vulnerabilidades</li>
-        <li>Laboratórios próprios e testes autorizados</li>
-      </ul>
-    </td>
-  </tr>
-</table>
+<a href="https://github.com/ViitorSousa01/Paisagismo-caderno-de-campo">
+  <img src="https://img.shields.io/badge/VERDEOS-Gest%C3%A3o%20de%20%C3%A1reas%20verdes-246b4a?style=for-the-badge" alt="VerdeOS" />
+</a>
 
-## Projetos em destaque
+**VerdeOS** é uma plataforma em evolução para organizar o trabalho de jardinagem e paisagismo: cadastro de áreas, planejamento, ordens de serviço, diário de campo, materiais, estimativas e histórico de manutenção.
 
-### [Caderno de Campo — Paisagismo](https://github.com/ViitorSousa01/Paisagismo-caderno-de-campo)
+- **Versão pública:** aplicação web/PWA com armazenamento local.
+- **Evolução em andamento:** base Android/Capacitor, estrutura Supabase e sincronização em desenvolvimento.
+- **Prioridade:** confiabilidade, segurança, operação em campo e preservação dos dados.
 
-Repositório de estudos práticos sobre preparo do solo, plantio, espaçamento, irrigação, adubação e manejo de gramados. Inclui checklists de execução e exercícios de observação para transformar a rotina de campo em aprendizado documentado.
+**Acesse:** [repositório](https://github.com/ViitorSousa01/Paisagismo-caderno-de-campo) · [aplicação](https://viitorsousa01.github.io/Paisagismo-caderno-de-campo/) · [documentação](https://github.com/ViitorSousa01/Paisagismo-caderno-de-campo/tree/main/docs)
+
+## 🧩 Outros projetos
 
 ### [Aura Soluções](https://github.com/ViitorSousa01/aura-foundation)
 
-Projeto de plataforma web em evolução, com frontend em Next.js e backend em FastAPI. O repositório está sendo organizado com foco em qualidade, documentação e práticas básicas de segurança.
+Projeto de plataforma web em reconstrução, com frontend em Next.js/React e backend em Python/FastAPI. O foco atual é consolidar arquitetura, autenticação, persistência, testes e integração real com serviços.
 
-> Projeto em desenvolvimento. Recursos que dependem de serviços externos, como autenticação completa e IA, permanecem desativados até serem implementados corretamente.
+> O repositório possui versões e branches em estágios diferentes. Funcionalidades planejadas ou experimentais não devem ser interpretadas como recursos já disponíveis em produção.
 
-## Próximos passos
+### [Scan2Text](https://github.com/ViitorSousa01/Scan2Text)
 
-- **Laboratório de Cibersegurança:** repositório independente de fundamentos, anotações e exercícios defensivos em ambientes controlados. Será destacado aqui quando estiver criado e tiver seu conteúdo inicial.
-- **Projetos práticos:** ferramentas simples para organizar rotinas, documentar processos e resolver problemas reais.
+Repositório reservado para um projeto de digitalização e extração de texto. Ainda sem uma versão funcional publicada.
 
-## Princípios
+## 🛠️ Tecnologias e temas de estudo
 
-- Aprender e documentar com honestidade.
-- Priorizar segurança, ética e autorização.
-- Não apresentar estudo como experiência profissional.
-- Valorizar soluções simples, úteis e bem organizadas.
+<p>
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React" />
+  <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js" />
+  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI" />
+  <img src="https://img.shields.io/badge/Supabase-3ECF8E?style=flat-square&logo=supabase&logoColor=white" alt="Supabase" />
+  <img src="https://img.shields.io/badge/Capacitor-119EFF?style=flat-square&logo=capacitor&logoColor=white" alt="Capacitor" />
+  <img src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black" alt="Linux" />
+</p>
+
+**Paisagismo e jardinagem**
+- Implantação de jardins, preparo do solo e plantio.
+- Espaçamento, acabamento e manutenção de canteiros.
+- Irrigação, adubação e manejo de gramados.
+- Organização de rotinas e acompanhamento de serviços.
+
+**Tecnologia e segurança**
+- Desenvolvimento web com React e TypeScript.
+- Fundamentos de Python e APIs.
+- Banco de dados, autenticação e controle de acesso.
+- Fundamentos de Linux, redes, privacidade e segurança defensiva.
+
+## 📌 Como organizo meus projetos
+
+- **Transparência:** diferencio recursos prontos, experimentais e planejados.
+- **Segurança:** não publico credenciais, dados privados ou informações de clientes.
+- **Documentação:** mantenho instruções de uso, arquitetura e limitações.
+- **Confiabilidade:** prefiro validar uma função antes de anunciar que está pronta.
+- **Aprendizado contínuo:** registro decisões e melhorias para evoluir com consistência.
 
 ---
 
 <p align="center">
-  <sub>São Paulo, Brasil · Aprendizado contínuo, prática e evolução.</sub>
+  <sub>São Paulo, Brasil · Projetos independentes · Prática, estudo e evolução contínua.</sub>
 </p>
